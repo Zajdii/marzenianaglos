@@ -133,7 +133,7 @@ Przy pierwszym uruchomieniu na tym projekcie **nie poprzestawaj na surowym przep
 - Świąteczny: dla każdego, ok. 60 minut, domy kultury i kluby.
 - Rozrywkowy: dla każdego, 45-90 minut (długość do ustalenia), głównie kluby.
 - O składzie (czasem powiększony o dodatkowych muzyków) piszemy **tylko** przy bajkowym i świątecznym.
-- Zamiast list piosenek pokazujemy nagrania z koncertów: `.video-list` > `figure.video` > `.video__frame` (iframe youtube-nocookie, `loading="lazy"`) + `figcaption.video__caption` (`.video__title`, `.video__meta`). Brak nagrania = `.video__frame--empty` z tekstem `.fill`. Przykład: koncert świąteczny MCK Płońsk 2025 (`5fsm0rRKS_o`, start 3186 s).
+- Zamiast list piosenek pokazujemy nagrania z koncertów: `.video-list` > `figure.video` > `.video__frame` (iframe youtube-nocookie, `loading="lazy"`) + `figcaption.video__caption` (`.video__title`, `.video__meta`). Brak nagrania = `.video__frame--empty` z tekstem `.fill`. Przykład: koncert świąteczny MCK Płońsk 2025 (`5fsm0rRKS_o`, od początku: bez parametru start, decyzja użytkownika). Skład w O nas: obie grupy w `.grid.member-grid` (auto-fill), żeby portrety wokalistek i instrumentalistów miały tę samą wielkość.
 - Zespół **nie gra wesel, imprez firmowych i podobnych wydarzeń** (zapisane na `wspolpraca.html`). Nie wspominaj o nich nigdzie jako o ofercie.
 
 ### Dostępność i kontrast

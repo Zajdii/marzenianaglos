@@ -653,6 +653,10 @@ p { max-width: 68ch; text-wrap: pretty; }
   backface-visibility: hidden;
 }
 
+/* Skład: ta sama szerokość kolumn w każdej grupie (auto-fill zostawia puste miejsca,
+   więc 3 wokalistki mają portrety tej samej wielkości co 4 instrumentalistów) */
+.member-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); }
+
 /* Skład na telefonie: dwie kolumny zamiast jednej, żeby portrety nie zajmowały całego ekranu */
 @media (max-width: 600px) {
   .member-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6) var(--space-3); }
