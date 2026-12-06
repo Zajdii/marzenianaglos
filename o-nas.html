@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O nas: Marzenia na Głos</title>
+  <meta name="description" content="Poznajcie skład zespołu Marzenia na Głos: trzy wokalistki, perkusja, klawisze, gitara i bas.">
+  <link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="./assets/favicon.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+
+  <!-- ===== NAGŁÓWEK (wspólny: zmiany wprowadzaj we wszystkich plikach .html) ===== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="./index.html" aria-label="Marzenia na Głos: strona główna">
+        <!-- LOGO: znak zespołu (assets/logo-znak.png) + nazwa tekstowa. Pełne logo jest w stopce (assets/logo.jpg). -->
+        <img class="brand__logo" src="./assets/logo-znak.png" alt="" width="40" height="40">
+        <span class="brand__text">Marzenia na Głos</span>
+      </a>
+      <nav class="nav" aria-label="Główna nawigacja">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="./index.html">Strona główna</a></li>
+          <li><a class="nav__link" href="./o-nas.html" aria-current="page">O nas</a></li>
+          <li><a class="nav__link" href="./index.html#repertuar">Repertuar</a></li>
+          <li><a class="nav__link" href="./rider.html">Rider</a></li>
+          <li><a class="nav__link" href="./wspolpraca.html">Współpraca</a></li>
+          <li class="nav__item--cta"><a class="nav__link" href="./index.html#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="tresc">
+
+    <header class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <span class="eyebrow">O nas</span>
+          <h1>Gramy piosenki, które dobrze znacie</h1>
+          <!-- TEKST: wstęp do podstrony -->
+          <p class="lead">Marzenia na Głos to siedem osób i trzy repertuary. Lubimy znane piosenki i gramy je po swojemu: na trzy głosy i z pełnym zespołem.</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== PODEJŚCIE DO MUZYKI ===== -->
+    <section class="section">
+      <div class="container split">
+        <div class="stack">
+          <span class="eyebrow">Nasze podejście</span>
+          <h2>Gramy z pasji, nie zawodowo</h2>
+        </div>
+        <!-- TEKST: szersze przedstawienie zespołu; możesz dopisać historię, pierwsze koncerty, ważne występy -->
+        <div class="prose">
+          <p>Nie jesteśmy zawodowymi muzykami. Każdy z nas na co dzień gdzieś pracuje, a muzyka to po prostu nasza pasja od dziecka. Dlatego w granie każdy wkłada dużo serca.</p>
+          <p>Wybieramy utwory, które ludzie znają i chętnie śpiewają. Część gramy blisko oryginału, w innych dodajemy coś od siebie: trochę inną harmonię, zmienione tempo albo miejsce na trzy głosy. Najważniejsze, żeby dobrze się ich słuchało.</p>
+          <p><span class="fill">[Miejsce na historię zespołu: kiedy i jak powstał, skąd nazwa, ważne koncerty.]</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKŁAD ===== -->
+    <section class="section section--alt" id="sklad">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Skład</span>
+          <h2>Kto stoi na scenie</h2>
+          <p class="lead">Trzy wokalistki i czteroosobowa sekcja instrumentalna.</p>
+        </div>
+
+        <!--
+          SKŁAD: każda osoba to jeden blok <article class="member">.
+          Zdjęcia: ./assets/sklad/imie-nazwisko.jpg (nazwa pliku podana przy każdej osobie; proporcje 4:5, np. 1200 x 1500 px).
+          Opisy w <span class="fill">[...]</span> to miejsca do uzupełnienia.
+        -->
+        <div class="stack--lg">
+
+          <!-- WOKAL -->
+          <div class="stack">
+            <h3 class="member-group__title">Wokal</h3>
+            <div class="grid grid--3">
+              <article class="member">
+                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/asia-falkowska.jpg">
+                  <img src="./assets/sklad/asia-falkowska.jpg" alt="Asia Falkowska" loading="lazy" width="1200" height="1500">
+                </div>
+                <div class="member__body">
+                  <span class="tag">Wokal</span>
+                  <h4 class="member__name">Asia Falkowska</h4>
+                  <p class="member__text"><span class="fill">[2-3 zdania o Asi.]</span></p>
+                </div>
+              </article>
+
+              <article class="member">
+                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/lidia-plociennik.jpg">
+                  <img src="./assets/sklad/lidia-plociennik.jpg" alt="Lidia Płóciennik" loading="lazy" width="1200" height="1500">
+                </div>
+                <div class="member__body">
+                  <span class="tag">Wokal</span>
+                  <h4 class="member__name">Lidia Płóciennik</h4>
+                  <p class="member__text"><span class="fill">[2-3 zdania o Lidii.]</span></p>
+                </div>
+              </article>
+
+              <article class="member">
+                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/ania-wlodarczyk.jpg">
+                  <img src="./assets/sklad/ania-wlodarczyk.jpg" alt="Ania Włodarczyk" loading="lazy" width="1200" height="1500">
+                </div>
+                <div class="member__body">
+                  <span class="tag">Wokal</span>
+                  <h4 class="member__name">Ania Włodarczyk</h4>
+                  <p class="member__text"><span class="fill">[2-3 zdania o Ani.]</span></p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- INSTRUMENTY -->
+          <div class="stack">
+            <h3 class="member-group__title">Instrumenty</h3>
+            <div class="grid grid--4">
+              <article class="member">
+                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/mateusz-krasny.jpg">
+                  <img src="./assets/sklad/mateusz-krasny.jpg" alt="Mateusz Krasny" loading="lazy" width="1200" height="1500">
+                </div>
+                <div class="member__body">
+                  <span class="tag">Perkusja i lider zespołu</span>
+                  <h4 class="member__name">Mateusz Krasny</h4>
+                  <p class="member__text"><span class="fill">[2-3 zdania o Mateuszu.]</span></p>
+                  <!-- TELEFON LIDERA: kontakt w sprawie koncertów -->
+                  <p class="member__text">Koncerty i współpraca: <a href="tel:+48694511638">+48 694 511 638</a></p>
+                </div>
+              </article>
+
+              <article class="member">
+                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/marcin-hajduk.jpg">
+                  <img src="./assets/sklad/marcin-hajduk.jpg" alt="Marcin Hajduk" loading="lazy" width="1200" height="1500">
+                </div>
+                <div class="member__body">
+                  <span class="tag">Klawisze i pianino</span>
+                  <h4 class="member__name">Marcin Hajduk</h4>
+                  <p class="member__text">W pracy Marcin prowadzi firmę, która świetnie ogarnia internetowe reklamy, a w Marzeniach na Głos przy klawiszach ogarnia różne dziwne gamy. Gra od czwartego roku życia, więc z klawiszami nie ma już nic do ukrycia.</p>
+                </div>
+              </article>
+
+              <article class="member">
+                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/krzysiek-kudla.jpg">
+                  <img src="./assets/sklad/krzysiek-kudla.jpg" alt="Krzysiek Kudła" loading="lazy" width="1200" height="1500">
+                </div>
+                <div class="member__body">
+                  <span class="tag">Gitara akustyczna i elektryczna</span>
+                  <h4 class="member__name">Krzysiek Kudła</h4>
+                  <p class="member__text"><span class="fill">[2-3 zdania o Krzyśku.]</span></p>
+                </div>
+              </article>
+
+              <article class="member">
+                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/michal-bartos.jpg">
+                  <img src="./assets/sklad/michal-bartos.jpg" alt="Michał Bartos" loading="lazy" width="1200" height="1500">
+                </div>
+                <div class="member__body">
+                  <span class="tag">Gitara basowa</span>
+                  <h4 class="member__name">Michał Bartos</h4>
+                  <p class="member__text"><span class="fill">[2-3 zdania o Michale.]</span></p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- GOŚCIE: blok informacyjny o instrumentach ad hoc -->
+          <aside class="note" aria-labelledby="goscie">
+            <p class="note__title" id="goscie">Goście na scenie</p>
+            <p class="muted">Do wybranych koncertów zapraszamy muzyków z innymi instrumentami. <span class="fill">[np. skrzypce, saksofon, instrumenty perkusyjne]</span> Dzięki temu każdy występ może zabrzmieć trochę inaczej.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta">
+          <div class="cta__text">
+            <h2 class="h3">Chcecie usłyszeć nas na żywo?</h2>
+            <p class="muted">Zadzwońcie do Mateusza albo sprawdźcie, jak wygląda współpraca.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--secondary" href="./wspolpraca.html">Zasady współpracy</a>
+            <!-- TELEFON (Mateusz Krasny, lider) -->
+            <a class="btn btn--primary" href="tel:+48694511638">Zadzwoń: +48 694 511 638</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== STOPKA (wspólna: zmiany wprowadzaj we wszystkich plikach .html) ===== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <img class="site-footer__logo" src="./assets/logo.jpg" alt="Logo Marzenia na Głos" width="112" height="112" loading="lazy">
+        <p class="site-footer__name">Marzenia na Głos</p>
+        <p class="muted">Znane piosenki w nowych aranżacjach.</p>
+      </div>
+      <nav aria-label="Strony">
+        <p class="site-footer__heading">Strony</p>
+        <ul>
+          <li><a href="./o-nas.html">O nas</a></li>
+          <li><a href="./repertuar-bajkowy.html">Repertuar bajkowy</a></li>
+          <li><a href="./repertuar-swiateczny.html">Repertuar świąteczny</a></li>
+          <li><a href="./repertuar-rozrywkowy.html">Repertuar rozrywkowy</a></li>
+          <li><a href="./rider.html">Rider</a></li>
+          <li><a href="./wspolpraca.html">Współpraca</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="site-footer__heading">Kontakt</p>
+        <ul>
+          <!-- TELEFON / E-MAIL / SOCIAL: podmień tutaj również -->
+          <li class="muted">Mateusz Krasny, lider zespołu</li>
+          <li><a class="site-footer__phone" href="tel:+48694511638">+48 694 511 638</a></li>
+          <li><a href="mailto:marzenianaglos@gmail.com">marzenianaglos@gmail.com</a></li>
+          <li><a href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <p class="site-footer__bottom">&copy; <span data-year>2026</span> Marzenia na Głos</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repertuar rozrywkowy: Marzenia na Głos</title>
+  <meta name="description" content="Repertuar rozrywkowy zespołu Marzenia na Głos: znane piosenki popowe i rockowe w świeżych aranżacjach. Opis koncertu i zdjęcia z występów.">
+  <link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="./assets/favicon.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+
+  <!-- ===== NAGŁÓWEK (wspólny: zmiany wprowadzaj we wszystkich plikach .html) ===== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="./index.html" aria-label="Marzenia na Głos: strona główna">
+        <!-- LOGO: znak zespołu (assets/logo-znak.png) + nazwa tekstowa. Pełne logo jest w stopce (assets/logo.jpg). -->
+        <img class="brand__logo" src="./assets/logo-znak.png" alt="" width="40" height="40">
+        <span class="brand__text">Marzenia na Głos</span>
+      </a>
+      <nav class="nav" aria-label="Główna nawigacja">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="./index.html">Strona główna</a></li>
+          <li><a class="nav__link" href="./o-nas.html">O nas</a></li>
+          <li><a class="nav__link" href="./index.html#repertuar" aria-current="true">Repertuar</a></li>
+          <li><a class="nav__link" href="./rider.html">Rider</a></li>
+          <li><a class="nav__link" href="./wspolpraca.html">Współpraca</a></li>
+          <li class="nav__item--cta"><a class="nav__link" href="./index.html#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="tresc">
+
+    <header class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <span class="eyebrow">Repertuar</span>
+          <h1>Repertuar rozrywkowy</h1>
+          <!-- TEKST: krótki opis repertuaru -->
+          <p class="lead">Znane kawałki popowe i rockowe w świeżych aranżacjach. Energia pełnego zespołu, trzy głosy i refreny, które publiczność śpiewa razem z nami.</p>
+          <div class="tag-row"><span class="tag">Pop i rock</span><span class="tag">Imprezy i wydarzenia</span></div>
+        </div>
+        <!-- Przełącznik repertuarów: aria-current="page" przy bieżącym -->
+        <nav class="subnav" aria-label="Repertuary">
+          <a href="./repertuar-bajkowy.html">Bajkowy</a>
+          <a href="./repertuar-swiateczny.html">Świąteczny</a>
+          <a href="./repertuar-rozrywkowy.html" aria-current="page">Rozrywkowy</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ===== OPIS ===== -->
+    <section class="section">
+      <div class="container split">
+        <div class="prose">
+          <h2 class="h3">Jak wygląda koncert</h2>
+          <p>Bierzemy przeboje z różnych dekad i gramy je po swojemu: czasem spokojniej i bardziej akustycznie, czasem mocniej niż w oryginale. Trzy wokalistki dzielą się utworami i spotykają w harmoniach.</p>
+          <p>Program układamy pod wydarzenie: inny na koncert plenerowy, inny na imprezę firmową, a jeszcze inny na kameralny wieczór w klubie.</p>
+        </div>
+        <!-- INFORMACJE: podmień wartości w <dd> -->
+        <dl class="facts">
+          <div class="facts__row"><dt>Dla kogo</dt><dd><span class="fill">[np. dorośli, publiczność festynowa, firmy]</span></dd></div>
+          <div class="facts__row"><dt>Czas koncertu</dt><dd><span class="fill">[np. 60-120 minut, w setach]</span></dd></div>
+          <div class="facts__row"><dt>Gdzie gramy</dt><dd><span class="fill">[festyny, dni miast, eventy firmowe, kluby]</span></dd></div>
+          <div class="facts__row"><dt>Skład</dt><dd>Pełny zespół, czasem z gośćmi</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== UTWORY ===== -->
+    <section class="section section--alt">
+      <div class="container container--narrow">
+        <div class="section-head">
+          <span class="eyebrow">Wybrane utwory</span>
+          <h2>Co gramy</h2>
+        </div>
+        <!-- UTWORY: jedna pozycja = jeden <li>. Tytuł w .song-list__title, oryginalny wykonawca w .song-list__meta -->
+        <ol class="song-list">
+          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[oryginalny wykonawca]</span></span></div></li>
+          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[oryginalny wykonawca]</span></span></div></li>
+          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[oryginalny wykonawca]</span></span></div></li>
+          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[oryginalny wykonawca]</span></span></div></li>
+          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[oryginalny wykonawca]</span></span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== GALERIA ===== -->
+    <section class="section" id="galeria">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Galeria</span>
+          <h2>Zdjęcia z koncertów rozrywkowych</h2>
+          <p class="lead">Kliknijcie zdjęcie, żeby je powiększyć.</p>
+        </div>
+
+        <!--
+          GALERIA: zdjęcia wrzucaj do ./assets/galeria/rozrywkowy/ jako 01.jpg, 02.jpg, 03.jpg ...
+          Pierwsze zdjęcie (01.jpg) jest też okładką karty na stronie głównej.
+          Nowe zdjęcie = skopiuj cały blok <figure class="gallery__item"> i zmień numer pliku (w href i src),
+          opis (alt) oraz podpis. Brakujące pliki pokazują się jako szare pola z opisem.
+        -->
+        <div class="gallery">
+          <figure class="gallery__item">
+            <a class="gallery__link media media--photo" href="./assets/galeria/rozrywkowy/01.jpg" data-placeholder="Zdjęcie 01">
+              <img src="./assets/galeria/rozrywkowy/01.jpg" alt="[Opis zdjęcia]" loading="lazy" width="1200" height="900">
+            </a>
+            <figcaption class="gallery__caption"><span class="fill">[Miejsce, data]</span></figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <a class="gallery__link media media--photo" href="./assets/galeria/rozrywkowy/02.jpg" data-placeholder="Zdjęcie 02">
+              <img src="./assets/galeria/rozrywkowy/02.jpg" alt="[Opis zdjęcia]" loading="lazy" width="1200" height="900">
+            </a>
+            <figcaption class="gallery__caption"><span class="fill">[Miejsce, data]</span></figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <a class="gallery__link media media--photo" href="./assets/galeria/rozrywkowy/03.jpg" data-placeholder="Zdjęcie 03">
+              <img src="./assets/galeria/rozrywkowy/03.jpg" alt="[Opis zdjęcia]" loading="lazy" width="1200" height="900">
+            </a>
+            <figcaption class="gallery__caption"><span class="fill">[Miejsce, data]</span></figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <a class="gallery__link media media--photo" href="./assets/galeria/rozrywkowy/04.jpg" data-placeholder="Zdjęcie 04">
+              <img src="./assets/galeria/rozrywkowy/04.jpg" alt="[Opis zdjęcia]" loading="lazy" width="1200" height="900">
+            </a>
+            <figcaption class="gallery__caption"><span class="fill">[Miejsce, data]</span></figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <a class="gallery__link media media--photo" href="./assets/galeria/rozrywkowy/05.jpg" data-placeholder="Zdjęcie 05">
+              <img src="./assets/galeria/rozrywkowy/05.jpg" alt="[Opis zdjęcia]" loading="lazy" width="1200" height="900">
+            </a>
+            <figcaption class="gallery__caption"><span class="fill">[Miejsce, data]</span></figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <a class="gallery__link media media--photo" href="./assets/galeria/rozrywkowy/06.jpg" data-placeholder="Zdjęcie 06">
+              <img src="./assets/galeria/rozrywkowy/06.jpg" alt="[Opis zdjęcia]" loading="lazy" width="1200" height="900">
+            </a>
+            <figcaption class="gallery__caption"><span class="fill">[Miejsce, data]</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta">
+          <div class="cta__text">
+            <h2 class="h3">Szukacie zespołu na event?</h2>
+            <p class="muted">Powiedzcie nam, jaka to impreza, a ułożymy program pod Waszą publiczność.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--secondary" href="./rider.html">Rider</a>
+            <!-- TELEFON -->
+            <a class="btn btn--primary" href="tel:+48694511638">Zadzwoń: +48 694 511 638</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== STOPKA (wspólna: zmiany wprowadzaj we wszystkich plikach .html) ===== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <img class="site-footer__logo" src="./assets/logo.jpg" alt="Logo Marzenia na Głos" width="112" height="112" loading="lazy">
+        <p class="site-footer__name">Marzenia na Głos</p>
+        <p class="muted">Znane piosenki w nowych aranżacjach.</p>
+      </div>
+      <nav aria-label="Strony">
+        <p class="site-footer__heading">Strony</p>
+        <ul>
+          <li><a href="./o-nas.html">O nas</a></li>
+          <li><a href="./repertuar-bajkowy.html">Repertuar bajkowy</a></li>
+          <li><a href="./repertuar-swiateczny.html">Repertuar świąteczny</a></li>
+          <li><a href="./repertuar-rozrywkowy.html">Repertuar rozrywkowy</a></li>
+          <li><a href="./rider.html">Rider</a></li>
+          <li><a href="./wspolpraca.html">Współpraca</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="site-footer__heading">Kontakt</p>
+        <ul>
+          <!-- TELEFON / E-MAIL / SOCIAL: podmień tutaj również -->
+          <li class="muted">Mateusz Krasny, lider zespołu</li>
+          <li><a class="site-footer__phone" href="tel:+48694511638">+48 694 511 638</a></li>
+          <li><a href="mailto:marzenianaglos@gmail.com">marzenianaglos@gmail.com</a></li>
+          <li><a href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <p class="site-footer__bottom">&copy; <span data-year>2026</span> Marzenia na Głos</p>
+    </div>
+  </footer>
+</body>
+</html>

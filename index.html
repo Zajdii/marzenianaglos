@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marzenia na Głos: zespół muzyczny</title>
+  <!-- TEKST: opis strony widoczny w wynikach Google -->
+  <meta name="description" content="Marzenia na Głos: siedmioosobowy zespół, który gra znane piosenki w nowych aranżacjach. Repertuar bajkowy, świąteczny i rozrywkowy.">
+  <link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="./assets/favicon.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+
+  <!-- ===== NAGŁÓWEK (wspólny: zmiany wprowadzaj we wszystkich plikach .html) ===== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="./index.html" aria-label="Marzenia na Głos: strona główna">
+        <!-- LOGO: znak zespołu (assets/logo-znak.png) + nazwa tekstowa. Pełne logo jest w stopce (assets/logo.jpg). -->
+        <img class="brand__logo" src="./assets/logo-znak.png" alt="" width="40" height="40">
+        <span class="brand__text">Marzenia na Głos</span>
+      </a>
+      <nav class="nav" aria-label="Główna nawigacja">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="./index.html" aria-current="page">Strona główna</a></li>
+          <li><a class="nav__link" href="./o-nas.html">O nas</a></li>
+          <li><a class="nav__link" href="./index.html#repertuar">Repertuar</a></li>
+          <li><a class="nav__link" href="./rider.html">Rider</a></li>
+          <li><a class="nav__link" href="./wspolpraca.html">Współpraca</a></li>
+          <li class="nav__item--cta"><a class="nav__link" href="./index.html#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="tresc">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__intro">
+          <div class="hero__title">
+            <span class="eyebrow">Zespół muzyczny</span>
+            <h1>Marzenia na Głos</h1>
+          </div>
+          <div class="hero__aside">
+            <!-- TEKST: krótki opis charakteru zespołu -->
+            <p class="lead">Znane piosenki w nowych, autorskich aranżacjach. Trzy głosy, pełny zespół i muzyka, przy której śpiewa cała sala.</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" href="#repertuar">Zobacz repertuar</a>
+              <!-- TELEFON: zmień numer w href i w tekście -->
+              <a class="btn btn--secondary" href="tel:+48694511638">Zadzwoń: +48 694 511 638</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ZDJĘCIE ZESPOŁU: wgraj ./assets/zespol.jpg (16:9, min. 2000 px szerokości) -->
+        <figure class="media media--hero" data-placeholder="Miejsce na zdjęcie zespołu (assets/zespol.jpg)">
+          <img src="./assets/zespol.jpg" alt="Zespół Marzenia na Głos na scenie" width="2000" height="1125" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== BIO ===== -->
+    <section class="section section--alt" id="o-zespole">
+      <div class="container split">
+        <div class="stack">
+          <span class="eyebrow">Kim jesteśmy</span>
+          <h2>Siedem osób, jedna wspólna pasja do dobrych aranżacji</h2>
+        </div>
+        <div class="stack--lg">
+          <!-- TEKST: krótkie bio zespołu -->
+          <div class="prose">
+            <p>Marzenia na Głos to zespół, który bierze piosenki znane wszystkim i opowiada je od nowa. Każdy utwór przechodzi przez nasze ręce: zmieniamy harmonie, tempo i brzmienie, ale zostawiamy to, za co ludzie go kochają.</p>
+            <p>Na scenie stoją trzy wokalistki i czteroosobowa sekcja. Do wybranych koncertów zapraszamy gości z innymi instrumentami, więc każdy występ może zabrzmieć trochę inaczej.</p>
+          </div>
+          <dl class="facts">
+            <div class="facts__row"><dt>Wokal</dt><dd>Trzy głosy żeńskie</dd></div>
+            <div class="facts__row"><dt>Sekcja</dt><dd>Klawisze, gitara, bas, perkusja</dd></div>
+            <div class="facts__row"><dt>Goście</dt><dd>Instrumenty ad hoc, zależnie od koncertu</dd></div>
+            <div class="facts__row"><dt>Repertuar</dt><dd>Bajkowy, świąteczny, rozrywkowy</dd></div>
+          </dl>
+          <a class="btn btn--text" href="./o-nas.html">Poznaj skład zespołu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REPERTUARY ===== -->
+    <section class="section" id="repertuar">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Repertuar</span>
+          <h2>Trzy programy na różne okazje</h2>
+          <p class="lead">Każdy repertuar to osobny koncert z własnym charakterem. Zajrzyjcie do opisów i zdjęć z występów.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <!-- KARTA: zdjęcie okładki to pierwsze zdjęcie z galerii repertuaru (01.jpg) -->
+          <article class="card card--link">
+            <div class="media media--wide card__media" data-placeholder="Zdjęcie z koncertu bajkowego">
+              <img src="./assets/galeria/bajkowy/01.jpg" alt="" loading="lazy" width="1200" height="800">
+            </div>
+            <div class="card__body">
+              <div class="tag-row"><span class="tag">Dla dzieci i rodzin</span></div>
+              <h3 class="card__title"><a class="card__link" href="./repertuar-bajkowy.html">Repertuar bajkowy</a></h3>
+              <p class="card__text">Piosenki ze znanych bajek w aranżacjach, przy których bawią się dzieci i rodzice.</p>
+              <span class="card__more btn btn--text">Repertuar i zdjęcia</span>
+            </div>
+          </article>
+
+          <article class="card card--link">
+            <div class="media media--wide card__media" data-placeholder="Zdjęcie z koncertu świątecznego">
+              <img src="./assets/galeria/swiateczny/01.jpg" alt="" loading="lazy" width="1200" height="800">
+            </div>
+            <div class="card__body">
+              <div class="tag-row"><span class="tag">Grudzień i okres świąt</span></div>
+              <h3 class="card__title"><a class="card__link" href="./repertuar-swiateczny.html">Repertuar świąteczny</a></h3>
+              <p class="card__text">Bożonarodzeniowe przeboje i kolędy w ciepłych, nowych opracowaniach na trzy głosy.</p>
+              <span class="card__more btn btn--text">Repertuar i zdjęcia</span>
+            </div>
+          </article>
+
+          <article class="card card--link">
+            <div class="media media--wide card__media" data-placeholder="Zdjęcie z koncertu rozrywkowego">
+              <img src="./assets/galeria/rozrywkowy/01.jpg" alt="" loading="lazy" width="1200" height="800">
+            </div>
+            <div class="card__body">
+              <div class="tag-row"><span class="tag">Pop i rock</span></div>
+              <h3 class="card__title"><a class="card__link" href="./repertuar-rozrywkowy.html">Repertuar rozrywkowy</a></h3>
+              <p class="card__text">Znane kawałki popowe i rockowe w świeżych aranżacjach na imprezy, festyny i wydarzenia firmowe.</p>
+              <span class="card__more btn btn--text">Repertuar i zdjęcia</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KONTAKT ===== -->
+    <section class="section section--alt" id="kontakt">
+      <div class="container split">
+        <div class="stack">
+          <span class="eyebrow">Kontakt</span>
+          <h2>Zaproście nas na swoje wydarzenie</h2>
+          <p class="muted">Napiszcie lub zadzwońcie: podajcie datę, miejsce i rodzaj wydarzenia, a przygotujemy propozycję koncertu. Organizatorów zachęcamy też do zajrzenia do zasad współpracy i ridera.</p>
+          <div class="btn-row">
+            <a class="btn btn--secondary" href="./wspolpraca.html">Zasady współpracy</a>
+            <a class="btn btn--secondary" href="./rider.html">Rider techniczny</a>
+          </div>
+        </div>
+        <div class="stack--lg">
+          <div class="stack">
+            <p class="muted small">Mateusz Krasny, lider zespołu</p>
+            <!-- TELEFON (lider zespołu): zmień numer w href (bez spacji) i w tekście -->
+            <a class="contact-phone" href="tel:+48694511638">+48 694 511 638</a>
+          </div>
+          <!-- KONTAKT I SOCIAL MEDIA: podmień adresy w href i nazwy profili -->
+          <ul class="contact-list">
+            <li><span class="contact-list__label">E-mail</span><a href="mailto:marzenianaglos@gmail.com">marzenianaglos@gmail.com</a></li>
+            <li><span class="contact-list__label">Facebook</span><a href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank">MarzeniaNaGlos</a></li>
+            <li><span class="contact-list__label">YouTube</span><a href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank">@marzenianaglos</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== STOPKA (wspólna: zmiany wprowadzaj we wszystkich plikach .html) ===== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <img class="site-footer__logo" src="./assets/logo.jpg" alt="Logo Marzenia na Głos" width="112" height="112" loading="lazy">
+        <p class="site-footer__name">Marzenia na Głos</p>
+        <p class="muted">Znane piosenki w nowych aranżacjach.</p>
+      </div>
+      <nav aria-label="Strony">
+        <p class="site-footer__heading">Strony</p>
+        <ul>
+          <li><a href="./o-nas.html">O nas</a></li>
+          <li><a href="./repertuar-bajkowy.html">Repertuar bajkowy</a></li>
+          <li><a href="./repertuar-swiateczny.html">Repertuar świąteczny</a></li>
+          <li><a href="./repertuar-rozrywkowy.html">Repertuar rozrywkowy</a></li>
+          <li><a href="./rider.html">Rider</a></li>
+          <li><a href="./wspolpraca.html">Współpraca</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="site-footer__heading">Kontakt</p>
+        <ul>
+          <!-- TELEFON / E-MAIL / SOCIAL: podmień tutaj również -->
+          <li class="muted">Mateusz Krasny, lider zespołu</li>
+          <li><a class="site-footer__phone" href="tel:+48694511638">+48 694 511 638</a></li>
+          <li><a href="mailto:marzenianaglos@gmail.com">marzenianaglos@gmail.com</a></li>
+          <li><a href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container">
+      <p class="site-footer__bottom">&copy; <span data-year>2026</span> Marzenia na Głos</p>
+    </div>
+  </footer>
+</body>
+</html>
