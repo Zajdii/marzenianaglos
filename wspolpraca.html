@@ -23,7 +23,7 @@
       <a class="brand" href="./index.html" aria-label="Marzenia na Głos: strona główna">
         <!-- LOGO: znak zespołu (assets/logo-znak.png) + nazwa tekstowa. Pełne logo jest w stopce (assets/logo.jpg). -->
         <img class="brand__logo" src="./assets/logo-znak.png" alt="" width="40" height="40">
-        <span class="brand__text">Marzenia na Głos</span>
+        <!-- NAPIS: assets/logo-napis.svg (ciemna wersja napisu) --><img class="brand__wordmark" src="./assets/logo-napis.svg" alt="Marzenia na Głos" width="223" height="62">
       </a>
       <nav class="nav" aria-label="Główna nawigacja">
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
@@ -44,7 +44,6 @@
     <header class="page-hero">
       <div class="container">
         <div class="page-hero__inner">
-          <span class="eyebrow">Dla organizatorów</span>
           <h1>Zasady współpracy</h1>
           <p class="lead">Kilka prostych zasad, dzięki którym koncert jest dobrze przygotowany po obu stronach.</p>
         </div>
@@ -82,7 +81,6 @@
     <section class="section section--alt" id="kontakt">
       <div class="container split">
         <div class="stack">
-          <span class="eyebrow">Kontakt</span>
           <h2>Porozmawiajmy o Waszym wydarzeniu</h2>
           <p class="muted">Zadzwońcie do Mateusza: podajcie datę, miejsce i rodzaj wydarzenia, a ustalimy szczegóły i wynagrodzenie.</p>
           <div class="btn-row">
@@ -92,13 +90,14 @@
         </div>
         <div class="stack--lg">
           <div class="stack">
-            <p class="muted small with-icon"><svg class="icon icon--accent" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg>Mateusz Krasny, lider zespołu</p>
+            <p class="muted small">Mateusz Krasny, lider zespołu</p>
             <!-- TELEFON (lider zespołu) -->
-            <a class="contact-phone" href="tel:+48694511638">+48 694 511 638</a>
+            <a class="contact-phone" href="tel:+48694511638"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg>+48 694 511 638</a>
           </div>
           <ul class="contact-list">
             <li><span class="contact-list__label"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#mail"></use></svg>E-mail</span><a href="mailto:marzenianaglos@gmail.com">marzenianaglos@gmail.com</a></li>
             <li><span class="contact-list__label"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#facebook"></use></svg>Facebook</span><a href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank">MarzeniaNaGlos</a></li>
+            <li><span class="contact-list__label"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#instagram"></use></svg>Instagram</span><a href="https://www.instagram.com/marzenia_na_glos/" rel="noopener" target="_blank">marzenia_na_glos</a></li>
           </ul>
         </div>
       </div>
@@ -130,10 +129,11 @@
         <ul>
           <!-- TELEFON / E-MAIL / SOCIAL: podmień tutaj również -->
           <li class="muted">Mateusz Krasny, lider zespołu</li>
-          <li><a class="site-footer__phone" href="tel:+48694511638">+48 694 511 638</a></li>
-          <li><a href="mailto:marzenianaglos@gmail.com">marzenianaglos@gmail.com</a></li>
-          <li><a href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank">Facebook</a></li>
-          <li><a href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank">YouTube</a></li>
+          <li><a class="site-footer__phone with-icon" href="tel:+48694511638"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg>+48 694 511 638</a></li>
+          <li><a class="with-icon" href="mailto:marzenianaglos@gmail.com"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#mail"></use></svg>marzenianaglos@gmail.com</a></li>
+          <li><a class="with-icon" href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#facebook"></use></svg>Facebook</a></li>
+          <li><a class="with-icon" href="https://www.instagram.com/marzenia_na_glos/" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#instagram"></use></svg>Instagram</a></li>
+          <li><a class="with-icon" href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#youtube"></use></svg>YouTube</a></li>
         </ul>
       </div>
     </div>

@@ -93,12 +93,13 @@ Przy pierwszym uruchomieniu na tym projekcie **nie poprzestawaj na surowym przep
 - Główny kontakt (koncerty, współpraca): **Mateusz Krasny, lider zespołu**, `+48 694 511 638` / `tel:+48694511638`. Jest w sekcjach kontaktu, stopce, przyciskach „Zadzwoń” i na jego karcie w O nas.
 - Kontakt techniczny (tylko na dole `rider.html`): Marcin Hajduk, `+48 604 204 591` / `tel:+48604204591`.
 - E-mail: `marzenianaglos@gmail.com`.
-- Social: `https://www.facebook.com/MarzeniaNaGlos`, `https://www.youtube.com/@marzenianaglos`. Instagramu na razie nie ma.
+- Social: `https://www.facebook.com/MarzeniaNaGlos`, `https://www.youtube.com/@marzenianaglos`, `https://www.instagram.com/marzenia_na_glos/` (bez parametru śledzącego `igsh`). Instagram jest w stopce wszystkich stron i w listach kontaktowych (index, współpraca), ikona `#instagram`.
 - Każdy tekst do uzupełnienia jest w `<span class="fill">[...]</span>`: podświetla się na stronie, więc łatwo go znaleźć. Po wpisaniu treści usuń span.
 
 ### Logo i zdjęcia (struktura `assets/`)
 - `assets/logo.jpg`: pełne logo (ciemne tło), pokazywane w stopce.
-- `assets/logo-znak.png`: wycięty znak (nuta w okręgu) do nagłówka, obok nazwy tekstowej.
+- `assets/logo-znak.png`: wycięty znak (nuta w okręgu) do nagłówka.
+- `assets/logo-napis.svg`: napis „Marzenia na Głos” w nagłówku obok znaku (`img.brand__wordmark`, wysokość 2,25 rem). To ciemna wersja (#262522) oryginału użytkownika, który miał jasny gradient. W komentarzach SVG nie używaj „--” (psuje plik).
 - Sygnet w przeglądarce (ten sam znak): `assets/favicon-32.png`, `assets/favicon.png` (192 px), `assets/apple-touch-icon.png` (180 px). Linki w `<head>` każdej strony.
 - `assets/rider/marzenia-na-glos-rider-techniczny.pdf`: rider do pobrania. Nowa wersja = podmień plik i zaktualizuj `rider.html`.
 - `assets/zespol.jpg`: zdjęcie w hero strony głównej (proporcje 16:9, min. 2000 px szerokości).
@@ -110,7 +111,8 @@ Przy pierwszym uruchomieniu na tym projekcie **nie poprzestawaj na surowym przep
 
 ### Wzorce UI (klasy)
 - Układ: `.container`, `.container--narrow`, `.section`, `.section--alt` (tło piaskowe), `.section-head`, `.split` (2 kolumny), `.grid` + `.grid--2/3/4`, `.stack` (pionowe odstępy).
-- Tekst: `.eyebrow` (mały oliwkowy nadtytuł, **bez kreski/pauzy przed nim**: decyzja użytkownika), `.lead`, `.muted`, `.fill` (placeholder).
+- Tekst: `.lead`, `.muted`, `.fill` (placeholder). **Nie używamy nadtytułów `.eyebrow`** nad nagłówkami (decyzja użytkownika: usunięte ze wszystkich stron; klasa została w CSS, ale nie wracaj do niej).
+- O nas, sekcja „Gramy z pasji”: zdjęcie `assets/o-nas.jpg` (4:3, `.media--photo`) pod nagłówkiem.
 - Akcje: `.btn` + `.btn--primary` / `.btn--secondary` / `.btn--text`, `.btn-row`.
 - Treść: `.card` (+ `.card--link`, `.card__media`, `.card__body`, `.card__title`, `.card__text`, `.card__more`), `.tag`, `.facts` (lista definicji klucz-wartość), `.note` (blok informacyjny: tło + pełna ramka 1px, bez paska z boku), `.song-list`, `.member`, `.member-group__title` (nagłówek grupy w składzie), `.facts--compact`.
 - Przełącznik dwóch wariantów: `.segmented` (`data-version-switch`) z przyciskami `.segmented__btn[data-version]` + panele `[data-version-panel]` w tej samej sekcji (main.js). Bez JS widać oba panele; na wydruku też oba.
@@ -126,6 +128,8 @@ Przy pierwszym uruchomieniu na tym projekcie **nie poprzestawaj na surowym przep
 - Dostępne ID: clock, users, user, map-pin, phone, mail, facebook, youtube, music, list-music, mic, star, snowflake, building, speaker, sliders, headphones, plug, file-text, wallet, calendar, download, play, video. Nowa ikona = nowy `<symbol>` w sprite.
 - Rozmiary i kolor: `.icon` (1em, kolor tekstu), `--sm`, `--lg`, `--accent` (oliwka). `.with-icon` = tekst z ikoną w linii. Ikony mają być **dyskretne**: cienka linia, bez kółek i tła (decyzja użytkownika).
 - Gdzie są: etykiety `.facts dt`, `.spec__label`, `.contact-list__label`, `.subnav`, `.card__icon` na kartach repertuarów, przyciski telefonu i PDF.
+- Wyjątek: `facebook`, `instagram`, `youtube` to pełne, jednokolorowe logotypy serwisów (własne `fill`), w kolorze oliwki. Są w listach kontaktowych i w stopce (stopka: telefon, e-mail i social z ikonami, klasa `.with-icon`).
+- Numer telefonu w sekcjach kontaktu (`.contact-phone`) jest średniej wielkości (`--font-size-lg`) z ikoną telefonu przed numerem.
 - Przypisanie repertuarów: bajkowy = star, świąteczny = snowflake, rozrywkowy = mic.
 
 ### Repertuary (ustalenia z zespołem)

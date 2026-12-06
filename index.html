@@ -24,7 +24,7 @@
       <a class="brand" href="./index.html" aria-label="Marzenia na Głos: strona główna">
         <!-- LOGO: znak zespołu (assets/logo-znak.png) + nazwa tekstowa. Pełne logo jest w stopce (assets/logo.jpg). -->
         <img class="brand__logo" src="./assets/logo-znak.png" alt="" width="40" height="40">
-        <span class="brand__text">Marzenia na Głos</span>
+        <!-- NAPIS: assets/logo-napis.svg (ciemna wersja napisu) --><img class="brand__wordmark" src="./assets/logo-napis.svg" alt="Marzenia na Głos" width="223" height="62">
       </a>
       <nav class="nav" aria-label="Główna nawigacja">
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
@@ -47,7 +47,6 @@
       <div class="container">
         <div class="hero__intro">
           <div class="hero__title">
-            <span class="eyebrow">Zespół muzyczny</span>
             <h1>Marzenia na Głos</h1>
           </div>
           <div class="hero__aside">
@@ -72,7 +71,6 @@
     <section class="section section--alt" id="o-zespole">
       <div class="container split">
         <div class="stack">
-          <span class="eyebrow">Kim jesteśmy</span>
           <h2>Siedem osób, jedna wspólna pasja do dobrych aranżacji</h2>
         </div>
         <div class="stack--lg">
@@ -96,7 +94,6 @@
     <section class="section" id="repertuar">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Repertuar</span>
           <h2>Trzy programy na różne okazje</h2>
           <p class="lead">Każdy repertuar to osobny koncert z własnym charakterem. Zajrzyjcie do opisów i zdjęć z występów.</p>
         </div>
@@ -146,7 +143,6 @@
     <section class="section section--alt" id="kontakt">
       <div class="container split">
         <div class="stack">
-          <span class="eyebrow">Kontakt</span>
           <h2>Zaproście nas na swoje wydarzenie</h2>
           <p class="muted">Napiszcie lub zadzwońcie: podajcie datę, miejsce i rodzaj wydarzenia, a przygotujemy propozycję koncertu. Organizatorów zachęcamy też do zajrzenia do zasad współpracy i ridera.</p>
           <div class="btn-row">
@@ -156,14 +152,15 @@
         </div>
         <div class="stack--lg">
           <div class="stack">
-            <p class="muted small with-icon"><svg class="icon icon--accent" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg>Mateusz Krasny, lider zespołu</p>
+            <p class="muted small">Mateusz Krasny, lider zespołu</p>
             <!-- TELEFON (lider zespołu): zmień numer w href (bez spacji) i w tekście -->
-            <a class="contact-phone" href="tel:+48694511638">+48 694 511 638</a>
+            <a class="contact-phone" href="tel:+48694511638"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg>+48 694 511 638</a>
           </div>
           <!-- KONTAKT I SOCIAL MEDIA: podmień adresy w href i nazwy profili -->
           <ul class="contact-list">
             <li><span class="contact-list__label"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#mail"></use></svg>E-mail</span><a href="mailto:marzenianaglos@gmail.com">marzenianaglos@gmail.com</a></li>
             <li><span class="contact-list__label"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#facebook"></use></svg>Facebook</span><a href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank">MarzeniaNaGlos</a></li>
+            <li><span class="contact-list__label"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#instagram"></use></svg>Instagram</span><a href="https://www.instagram.com/marzenia_na_glos/" rel="noopener" target="_blank">marzenia_na_glos</a></li>
             <li><span class="contact-list__label"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#youtube"></use></svg>YouTube</span><a href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank">@marzenianaglos</a></li>
           </ul>
         </div>
@@ -196,10 +193,11 @@
         <ul>
           <!-- TELEFON / E-MAIL / SOCIAL: podmień tutaj również -->
           <li class="muted">Mateusz Krasny, lider zespołu</li>
-          <li><a class="site-footer__phone" href="tel:+48694511638">+48 694 511 638</a></li>
-          <li><a href="mailto:marzenianaglos@gmail.com">marzenianaglos@gmail.com</a></li>
-          <li><a href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank">Facebook</a></li>
-          <li><a href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank">YouTube</a></li>
+          <li><a class="site-footer__phone with-icon" href="tel:+48694511638"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg>+48 694 511 638</a></li>
+          <li><a class="with-icon" href="mailto:marzenianaglos@gmail.com"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#mail"></use></svg>marzenianaglos@gmail.com</a></li>
+          <li><a class="with-icon" href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#facebook"></use></svg>Facebook</a></li>
+          <li><a class="with-icon" href="https://www.instagram.com/marzenia_na_glos/" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#instagram"></use></svg>Instagram</a></li>
+          <li><a class="with-icon" href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#youtube"></use></svg>YouTube</a></li>
         </ul>
       </div>
     </div>

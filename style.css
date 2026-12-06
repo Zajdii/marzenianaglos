@@ -376,6 +376,9 @@ p { max-width: 68ch; text-wrap: pretty; }
   white-space: nowrap;
 }
 .brand.has-logo .brand__logo { display: block; }
+/* Napis (wordmark) zamiast tekstu: wysokość ustala rozmiar, szerokość wynika z proporcji pliku */
+.brand__wordmark { display: block; height: 2.25rem; width: auto; }
+@media (max-width: 600px) { .brand__wordmark { height: 1.875rem; } }
 .brand:hover { color: var(--text-primary); }
 
 .nav__toggle {
@@ -685,13 +688,15 @@ p { max-width: 68ch; text-wrap: pretty; }
 
 /* Kontakt */
 .contact-phone {
-  display: block;
-  font-size: var(--font-size-2xl);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--font-size-lg);
   font-weight: var(--font-weight-semibold);
-  letter-spacing: var(--tracking-tight);
   line-height: var(--line-tight);
   text-decoration: none;
 }
+.contact-phone .icon { width: 1.25rem; height: 1.25rem; color: var(--accent-olive-strong); }
 .contact-list { display: grid; border-top: 1px solid var(--border-subtle); }
 .contact-list li {
   display: flex;
@@ -1060,6 +1065,7 @@ p { max-width: 68ch; text-wrap: pretty; }
 .site-footer a { text-decoration: none; color: var(--text-secondary); }
 .site-footer a:hover { color: var(--text-primary); text-decoration: underline; text-decoration-color: var(--accent-olive); }
 .site-footer__phone { font-size: var(--font-size-base); font-weight: var(--font-weight-semibold); color: var(--text-primary) !important; }
+.site-footer .with-icon .icon { color: var(--accent-olive-strong); }
 .site-footer__bottom {
   max-width: none;
   margin-top: var(--space-7);

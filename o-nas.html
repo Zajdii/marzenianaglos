@@ -23,7 +23,7 @@
       <a class="brand" href="./index.html" aria-label="Marzenia na Głos: strona główna">
         <!-- LOGO: znak zespołu (assets/logo-znak.png) + nazwa tekstowa. Pełne logo jest w stopce (assets/logo.jpg). -->
         <img class="brand__logo" src="./assets/logo-znak.png" alt="" width="40" height="40">
-        <span class="brand__text">Marzenia na Głos</span>
+        <!-- NAPIS: assets/logo-napis.svg (ciemna wersja napisu) --><img class="brand__wordmark" src="./assets/logo-napis.svg" alt="Marzenia na Głos" width="223" height="62">
       </a>
       <nav class="nav" aria-label="Główna nawigacja">
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
@@ -44,7 +44,6 @@
     <header class="page-hero">
       <div class="container">
         <div class="page-hero__inner">
-          <span class="eyebrow">O nas</span>
           <h1>Gramy piosenki, które dobrze znacie</h1>
           <!-- TEKST: wstęp do podstrony -->
           <p class="lead">Marzenia na Głos to siedem osób i trzy repertuary. Lubimy znane piosenki i gramy je po swojemu: na trzy głosy i z pełnym zespołem.</p>
@@ -56,8 +55,11 @@
     <section class="section">
       <div class="container split">
         <div class="stack">
-          <span class="eyebrow">Nasze podejście</span>
           <h2>Gramy z pasji, nie zawodowo</h2>
+          <!-- ZDJĘCIE: podmień plik ./assets/o-nas.jpg (np. zespół na próbie lub koncercie; proporcje 4:3, min. 1200 px szerokości) -->
+          <figure class="media media--photo" data-placeholder="Miejsce na zdjęcie zespołu (assets/o-nas.jpg)">
+            <img src="./assets/o-nas.jpg" alt="Marzenia na Głos na próbie" loading="lazy" width="1600" height="1200">
+          </figure>
         </div>
         <!-- TEKST: szersze przedstawienie zespołu; możesz dopisać historię, pierwsze koncerty, ważne występy -->
         <div class="prose">
@@ -72,7 +74,6 @@
     <section class="section section--alt" id="sklad">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Skład</span>
           <h2>Kto stoi na scenie</h2>
           <p class="lead">Trzy wokalistki i czteroosobowa sekcja instrumentalna.</p>
         </div>
@@ -277,10 +278,11 @@
         <ul>
           <!-- TELEFON / E-MAIL / SOCIAL: podmień tutaj również -->
           <li class="muted">Mateusz Krasny, lider zespołu</li>
-          <li><a class="site-footer__phone" href="tel:+48694511638">+48 694 511 638</a></li>
-          <li><a href="mailto:marzenianaglos@gmail.com">marzenianaglos@gmail.com</a></li>
-          <li><a href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank">Facebook</a></li>
-          <li><a href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank">YouTube</a></li>
+          <li><a class="site-footer__phone with-icon" href="tel:+48694511638"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg>+48 694 511 638</a></li>
+          <li><a class="with-icon" href="mailto:marzenianaglos@gmail.com"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#mail"></use></svg>marzenianaglos@gmail.com</a></li>
+          <li><a class="with-icon" href="https://www.facebook.com/MarzeniaNaGlos" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#facebook"></use></svg>Facebook</a></li>
+          <li><a class="with-icon" href="https://www.instagram.com/marzenia_na_glos/" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#instagram"></use></svg>Instagram</a></li>
+          <li><a class="with-icon" href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#youtube"></use></svg>YouTube</a></li>
         </ul>
       </div>
     </div>
