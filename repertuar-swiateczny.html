@@ -47,14 +47,14 @@
           <span class="eyebrow">Repertuar</span>
           <h1>Repertuar świąteczny</h1>
           <!-- TEKST: krótki opis repertuaru -->
-          <p class="lead">Bożonarodzeniowe przeboje i kolędy w nowych opracowaniach na trzy głosy. Ciepły, nastrojowy koncert na wigilie firmowe, jarmarki i spotkania w gronie bliskich.</p>
-          <div class="tag-row"><span class="tag">Grudzień i okres świąt</span><span class="tag">Kolędy i przeboje</span></div>
+          <p class="lead">Bożonarodzeniowe przeboje i kolędy w ciepłych, nastrojowych wersjach. Koncert dla każdego, na zimowe wieczory w domach kultury i klubach.</p>
+          <div class="tag-row"><span class="tag">Dla każdego</span><span class="tag">Grudzień i okres świąt</span></div>
         </div>
         <!-- Przełącznik repertuarów: aria-current="page" przy bieżącym -->
         <nav class="subnav" aria-label="Repertuary">
-          <a href="./repertuar-bajkowy.html">Bajkowy</a>
-          <a href="./repertuar-swiateczny.html" aria-current="page">Świąteczny</a>
-          <a href="./repertuar-rozrywkowy.html">Rozrywkowy</a>
+          <a href="./repertuar-bajkowy.html"><svg class="icon icon--sm" aria-hidden="true"><use href="./assets/icons.svg#star"></use></svg>Bajkowy</a>
+          <a href="./repertuar-swiateczny.html" aria-current="page"><svg class="icon icon--sm" aria-hidden="true"><use href="./assets/icons.svg#snowflake"></use></svg>Świąteczny</a>
+          <a href="./repertuar-rozrywkowy.html"><svg class="icon icon--sm" aria-hidden="true"><use href="./assets/icons.svg#mic"></use></svg>Rozrywkowy</a>
         </nav>
       </div>
     </header>
@@ -64,34 +64,42 @@
       <div class="container split">
         <div class="prose">
           <h2 class="h3">Jak wygląda koncert</h2>
-          <p>Łączymy polskie kolędy z zagranicznymi świątecznymi przebojami. Trzy głosy pozwalają nam budować harmonie, które w znanych melodiach brzmią świeżo, a sekcja daje im ciepłe, pełne tło.</p>
-          <p>Koncert może być spokojnym tłem spotkania albo głównym punktem wieczoru, ze wspólnym śpiewaniem kolęd na koniec.</p>
+          <p>Łączymy polskie kolędy z zagranicznymi świątecznymi przebojami, w spokojniejszych i bardziej energicznych wersjach. To koncert dla każdego, niezależnie od wieku.</p>
+          <p>Gramy go w domach kultury i klubach. Do niektórych występów zapraszamy dodatkowych muzyków, więc skład bywa powiększony.</p>
         </div>
         <!-- INFORMACJE: podmień wartości w <dd> -->
         <dl class="facts">
-          <div class="facts__row"><dt>Dla kogo</dt><dd><span class="fill">[np. firmy, miasta, parafie, domy kultury]</span></dd></div>
-          <div class="facts__row"><dt>Czas koncertu</dt><dd><span class="fill">[np. 60-90 minut]</span></dd></div>
-          <div class="facts__row"><dt>Gdzie gramy</dt><dd><span class="fill">[wigilie firmowe, jarmarki, koncerty kolęd]</span></dd></div>
-          <div class="facts__row"><dt>Terminy</dt><dd><span class="fill">[np. od końca listopada do początku stycznia]</span></dd></div>
+          <div class="facts__row"><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#users"></use></svg>Dla kogo</dt><dd>Dla każdego</dd></div>
+          <div class="facts__row"><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#clock"></use></svg>Czas koncertu</dt><dd>Około 60 minut</dd></div>
+          <div class="facts__row"><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#building"></use></svg>Gdzie gramy</dt><dd>Domy kultury i kluby</dd></div>
+          <div class="facts__row"><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#music"></use></svg>Skład</dt><dd>Czasem powiększony o dodatkowych muzyków</dd></div>
         </dl>
       </div>
     </section>
 
-    <!-- ===== UTWORY ===== -->
-    <section class="section section--alt">
+    <!-- ===== NAGRANIA ===== -->
+    <section class="section section--alt" id="nagrania">
       <div class="container container--narrow">
         <div class="section-head">
-          <span class="eyebrow">Wybrane utwory</span>
-          <h2>Co gramy</h2>
+          <span class="eyebrow">Nagrania</span>
+          <h2>Posłuchajcie, jak gramy</h2>
         </div>
-        <!-- UTWORY: jedna pozycja = jeden <li>. Tytuł w .song-list__title, wykonawca lub „kolęda” w .song-list__meta -->
-        <ol class="song-list">
-          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[kolęda / oryginalny wykonawca]</span></span></div></li>
-          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[kolęda / oryginalny wykonawca]</span></span></div></li>
-          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[kolęda / oryginalny wykonawca]</span></span></div></li>
-          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[kolęda / oryginalny wykonawca]</span></span></div></li>
-          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[kolęda / oryginalny wykonawca]</span></span></div></li>
-        </ol>
+        <!--
+          NAGRANIA: każdy film to jeden blok <figure class="video">. Nowy film = skopiuj blok i zmień:
+          ID filmu w src (część linku po "v="), start (sekundy z "t=", bez "s"), title oraz podpis.
+        -->
+        <div class="video-list">
+          <figure class="video">
+            <div class="video__frame">
+              <iframe src="https://www.youtube-nocookie.com/embed/5fsm0rRKS_o?start=3186" title="Koncert świąteczny Marzenia na Głos, MCK Płońsk 2025" loading="lazy"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <figcaption class="video__caption">
+              <span><span class="video__title">Koncert świąteczny, MCK Płońsk</span> <span class="video__meta">2025</span></span>
+              <a class="with-icon" href="https://www.youtube.com/watch?v=5fsm0rRKS_o&amp;t=3186s" rel="noopener" target="_blank"><svg class="icon icon--sm" aria-hidden="true"><use href="./assets/icons.svg#youtube"></use></svg>Otwórz na YouTube</a>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -160,9 +168,9 @@
             <p class="muted">Grudniowe terminy rozchodzą się szybko. Zadzwońcie wcześniej, żeby zarezerwować datę.</p>
           </div>
           <div class="btn-row">
-            <a class="btn btn--secondary" href="./rider.html">Rider</a>
-            <!-- TELEFON -->
-            <a class="btn btn--primary" href="tel:+48694511638">Zadzwoń: +48 694 511 638</a>
+            <a class="btn btn--secondary" href="./wspolpraca.html">Zasady współpracy</a>
+            <!-- TELEFON (lider zespołu) -->
+            <a class="btn btn--primary" href="tel:+48694511638"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg>Zadzwoń: +48 694 511 638</a>
           </div>
         </div>
       </div>

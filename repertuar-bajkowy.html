@@ -47,14 +47,14 @@
           <span class="eyebrow">Repertuar</span>
           <h1>Repertuar bajkowy</h1>
           <!-- TEKST: krótki opis repertuaru -->
-          <p class="lead">Piosenki ze znanych bajek w nowych aranżacjach. Koncert, na którym dzieci śpiewają, tańczą i klaszczą razem z nami, a rodzice odkrywają ulubione melodie na nowo.</p>
-          <div class="tag-row"><span class="tag">Dla dzieci i rodzin</span><span class="tag">Wspólne śpiewanie</span></div>
+          <p class="lead">Przeboje ze znanych bajek, przy których świetnie bawią się i dzieci, i dorośli. Koncert, na którym cała sala może śpiewać razem z nami.</p>
+          <div class="tag-row"><span class="tag">Dla dzieci i dorosłych</span><span class="tag">Domy kultury</span></div>
         </div>
         <!-- Przełącznik repertuarów: aria-current="page" przy bieżącym -->
         <nav class="subnav" aria-label="Repertuary">
-          <a href="./repertuar-bajkowy.html" aria-current="page">Bajkowy</a>
-          <a href="./repertuar-swiateczny.html">Świąteczny</a>
-          <a href="./repertuar-rozrywkowy.html">Rozrywkowy</a>
+          <a href="./repertuar-bajkowy.html" aria-current="page"><svg class="icon icon--sm" aria-hidden="true"><use href="./assets/icons.svg#star"></use></svg>Bajkowy</a>
+          <a href="./repertuar-swiateczny.html"><svg class="icon icon--sm" aria-hidden="true"><use href="./assets/icons.svg#snowflake"></use></svg>Świąteczny</a>
+          <a href="./repertuar-rozrywkowy.html"><svg class="icon icon--sm" aria-hidden="true"><use href="./assets/icons.svg#mic"></use></svg>Rozrywkowy</a>
         </nav>
       </div>
     </header>
@@ -64,34 +64,43 @@
       <div class="container split">
         <div class="prose">
           <h2 class="h3">Jak wygląda koncert</h2>
-          <p>Gramy piosenki, które dzieci znają z ekranu, ale w żywym, zespołowym brzmieniu. Trzy wokalistki prowadzą publiczność przez kolejne utwory, zachęcają do śpiewania i ruchu, a sekcja dba o to, żeby było rytmicznie i radośnie.</p>
-          <p>Program dopasowujemy do wieku publiczności i charakteru wydarzenia: od przedszkoli i szkół, przez pikniki rodzinne, po dni dziecka i festyny.</p>
+          <p>Gramy przeboje ze znanych bajek, które dzieci znają z ekranu, a dorośli pamiętają z dzieciństwa. Dzięki temu dobrze bawią się wszyscy: i najmłodsi, i ich rodzice.</p>
+          <p>Ten koncert przygotowujemy przede wszystkim dla domów kultury i innych instytucji kultury. Do niektórych występów zapraszamy dodatkowych muzyków, więc skład bywa powiększony.</p>
         </div>
         <!-- INFORMACJE: podmień wartości w <dd> -->
         <dl class="facts">
-          <div class="facts__row"><dt>Dla kogo</dt><dd><span class="fill">[np. dzieci 3-10 lat i rodzice]</span></dd></div>
-          <div class="facts__row"><dt>Czas koncertu</dt><dd><span class="fill">[np. 45-60 minut]</span></dd></div>
-          <div class="facts__row"><dt>Gdzie gramy</dt><dd><span class="fill">[przedszkola, szkoły, pikniki, domy kultury]</span></dd></div>
-          <div class="facts__row"><dt>Skład</dt><dd>Pełny zespół lub wersja kameralna</dd></div>
+          <div class="facts__row"><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#users"></use></svg>Dla kogo</dt><dd>Dzieci i dorośli</dd></div>
+          <div class="facts__row"><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#clock"></use></svg>Czas koncertu</dt><dd>Około 60 minut</dd></div>
+          <div class="facts__row"><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#building"></use></svg>Gdzie gramy</dt><dd>Przede wszystkim domy kultury i inne instytucje kultury</dd></div>
+          <div class="facts__row"><dt><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#music"></use></svg>Skład</dt><dd>Czasem powiększony o dodatkowych muzyków</dd></div>
         </dl>
       </div>
     </section>
 
-    <!-- ===== UTWORY ===== -->
-    <section class="section section--alt">
+    <!-- ===== NAGRANIA ===== -->
+    <section class="section section--alt" id="nagrania">
       <div class="container container--narrow">
         <div class="section-head">
-          <span class="eyebrow">Wybrane utwory</span>
-          <h2>Co gramy</h2>
+          <span class="eyebrow">Nagrania</span>
+          <h2>Posłuchajcie, jak gramy</h2>
         </div>
-        <!-- UTWORY: jedna pozycja = jeden <li>. Tytuł w .song-list__title, bajka/film w .song-list__meta -->
-        <ol class="song-list">
-          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[z bajki / filmu]</span></span></div></li>
-          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[z bajki / filmu]</span></span></div></li>
-          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[z bajki / filmu]</span></span></div></li>
-          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[z bajki / filmu]</span></span></div></li>
-          <li><div><span class="song-list__title"><span class="fill">[Tytuł utworu]</span></span><span class="song-list__meta"><span class="fill">[z bajki / filmu]</span></span></div></li>
-        </ol>
+        <!--
+          NAGRANIA: żeby dodać film z YouTube, zamień poniższy blok .video__frame--empty na:
+          <div class="video__frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/ID_FILMU?start=SEKUNDY" title="Opis nagrania" loading="lazy"
+              allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          ID_FILMU to część linku po "v=", SEKUNDY to wartość po "t=" (bez "s"). Gotowy przykład jest w repertuar-swiateczny.html.
+        -->
+        <div class="video-list">
+          <figure class="video">
+            <div class="video__frame video__frame--empty">
+              <svg class="icon icon--lg icon--accent" aria-hidden="true"><use href="./assets/icons.svg#video"></use></svg>
+              <p><span class="fill">[Miejsce na nagranie z koncertu bajkowego]</span></p>
+              <a class="with-icon" href="https://www.youtube.com/@marzenianaglos" rel="noopener" target="_blank"><svg class="icon icon--sm" aria-hidden="true"><use href="./assets/icons.svg#youtube"></use></svg>Nasze nagrania na YouTube</a>
+            </div>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -156,13 +165,13 @@
       <div class="container">
         <div class="cta">
           <div class="cta__text">
-            <h2 class="h3">Koncert bajkowy na Waszym wydarzeniu?</h2>
-            <p class="muted">Zadzwońcie albo napiszcie: dopasujemy program do wieku dzieci i miejsca.</p>
+            <h2 class="h3">Koncert bajkowy w Waszym domu kultury?</h2>
+            <p class="muted">Zadzwońcie albo napiszcie: ustalimy termin i szczegóły.</p>
           </div>
           <div class="btn-row">
-            <a class="btn btn--secondary" href="./rider.html">Rider</a>
-            <!-- TELEFON -->
-            <a class="btn btn--primary" href="tel:+48694511638">Zadzwoń: +48 694 511 638</a>
+            <a class="btn btn--secondary" href="./wspolpraca.html">Zasady współpracy</a>
+            <!-- TELEFON (lider zespołu) -->
+            <a class="btn btn--primary" href="tel:+48694511638"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg>Zadzwoń: +48 694 511 638</a>
           </div>
         </div>
       </div>

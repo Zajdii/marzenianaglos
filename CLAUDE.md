@@ -103,6 +103,7 @@ Przy pierwszym uruchomieniu na tym projekcie **nie poprzestawaj na surowym przep
 - `assets/rider/marzenia-na-glos-rider-techniczny.pdf`: rider do pobrania. Nowa wersja = podmień plik i zaktualizuj `rider.html`.
 - `assets/zespol.jpg`: zdjęcie w hero strony głównej (proporcje 16:9, min. 2000 px szerokości).
 - `assets/sklad/<imie-nazwisko>.jpg`: portrety składu (4:5): `asia-falkowska`, `lidia-plociennik`, `ania-wlodarczyk`, `mateusz-krasny`, `marcin-hajduk`, `krzysiek-kudla`, `michal-bartos`.
+- Każda osoba ma dwa zdjęcia: `<imie-nazwisko>.jpg` (prywatne, domyślnie widoczne) i `<imie-nazwisko>-instrument.jpg` (z instrumentem). Karta `.flip` > `.flip__inner` > dwa `.media.flip__face` (tył: `--back`) obraca się po najechaniu (dotyk: stuknięcie, klawiatura: fokus). `main.js` włącza obrót (`.is-flippable`) tylko, gdy oba pliki istnieją. Przy `prefers-reduced-motion` zdjęcia podmieniają się bez obrotu. Gotowe: Marcin Hajduk (zdjęcia przeskalowane do 1200 x 1600).
 - Skład w O nas jest podzielony na grupy „Wokal” (3 osoby) i „Instrumenty” (4 osoby). Zespół to amatorzy z pasji (każdy pracuje na co dzień): tak o sobie mówią, bez przesadnego akcentu na „autorskie aranżacje”.
 - `assets/galeria/<repertuar>/01.jpg`, `02.jpg` ...: galerie (`bajkowy`, `swiateczny`, `rozrywkowy`). Pierwsze zdjęcie (`01.jpg`) jest też okładką karty repertuaru na stronie głównej.
 - Brakujące zdjęcie nie psuje układu: `main.js` dodaje klasę `.is-empty`, a CSS pokazuje tekst z atrybutu `data-placeholder`.
@@ -119,6 +120,21 @@ Przy pierwszym uruchomieniu na tym projekcie **nie poprzestawaj na surowym przep
 - Rider (dane z PDF zespołu: wersje optimum i minimum): `.toc` (spis treści), `.rider-section`, `.version-card` (+ `--primary`) ze `.stats`, `.spec-grid` > `.spec`, `.note--highlight` + `.note__big`, `.table-wrap` + `.table` (+ `--compact`, `.center`, `.dot` / `.dot--off`), `.table-note`, `.h-with-tag`.
 - Stage plot w HTML: `.stage-wrap` > `.stage` > `.stage__grid` > `.stage__item` (`--back` = tylny rząd) z `.stage__box`, `.stage__power` (230 V), `.stage__monitor` (`--shared`, `--none`); `.stage__audience`, `.stage__legend`.
 - Podstrony: `.page-hero` (nagłówek podstrony), `.subnav` (przełącznik repertuarów), `.cta` (pas z zaproszeniem do kontaktu).
+
+### Ikony
+- Sprite `assets/icons.svg` (ścieżki w stylu Lucide, licencja ISC). Użycie: `<svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#ID"></use></svg>` przed tekstem.
+- Dostępne ID: clock, users, user, map-pin, phone, mail, facebook, youtube, music, list-music, mic, star, snowflake, building, speaker, sliders, headphones, plug, file-text, wallet, calendar, download, play, video. Nowa ikona = nowy `<symbol>` w sprite.
+- Rozmiary i kolor: `.icon` (1em, kolor tekstu), `--sm`, `--lg`, `--accent` (oliwka). `.with-icon` = tekst z ikoną w linii. Ikony mają być **dyskretne**: cienka linia, bez kółek i tła (decyzja użytkownika).
+- Gdzie są: etykiety `.facts dt`, `.spec__label`, `.contact-list__label`, `.subnav`, `.card__icon` na kartach repertuarów, przyciski telefonu i PDF.
+- Przypisanie repertuarów: bajkowy = star, świąteczny = snowflake, rozrywkowy = mic.
+
+### Repertuary (ustalenia z zespołem)
+- Bajkowy: dla dzieci i dorosłych, ok. 60 minut, głównie domy kultury i inne instytucje kultury.
+- Świąteczny: dla każdego, ok. 60 minut, domy kultury i kluby.
+- Rozrywkowy: dla każdego, 45-90 minut (długość do ustalenia), głównie kluby.
+- O składzie (czasem powiększony o dodatkowych muzyków) piszemy **tylko** przy bajkowym i świątecznym.
+- Zamiast list piosenek pokazujemy nagrania z koncertów: `.video-list` > `figure.video` > `.video__frame` (iframe youtube-nocookie, `loading="lazy"`) + `figcaption.video__caption` (`.video__title`, `.video__meta`). Brak nagrania = `.video__frame--empty` z tekstem `.fill`. Przykład: koncert świąteczny MCK Płońsk 2025 (`5fsm0rRKS_o`, start 3186 s).
+- Zespół **nie gra wesel, imprez firmowych i podobnych wydarzeń** (zapisane na `wspolpraca.html`). Nie wspominaj o nich nigdzie jako o ofercie.
 
 ### Dostępność i kontrast
 - Tekst biały na `--accent-olive` (#7A896B) ma kontrast ok. 3,7:1 (poniżej WCAG AA 4,5:1). Dlatego przyciski i linki tekstowe używają `--accent-olive-strong` (#647256, kontrast 5,1:1), a jaśniejsza oliwka służy do linii, podkreśleń i akcentów dekoracyjnych.

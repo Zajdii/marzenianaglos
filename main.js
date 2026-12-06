@@ -133,6 +133,24 @@
     dialog.showModal();
   });
 
+  /* 4a. Portrety z obrotem (O nas): obrót tylko wtedy, gdy są oba zdjęcia */
+  var noHover = window.matchMedia && window.matchMedia('(hover: none)').matches;
+  document.querySelectorAll('.flip').forEach(function (flip) {
+    var front = flip.querySelector('.flip__face:not(.flip__face--back) > img');
+    var back = flip.querySelector('.flip__face--back > img');
+    if (!front || !back) return;
+    if (back.loading === 'lazy') back.loading = 'eager'; // tył i tak jest poza widokiem, ładujemy go od razu
+    whenImage(back, function () {
+      whenImage(front, function () {
+        flip.classList.add('is-flippable');
+        flip.setAttribute('tabindex', '0');
+        if (noHover) {
+          flip.addEventListener('click', function () { flip.classList.toggle('is-flipped'); });
+        }
+      }, function () {});
+    }, function () {});
+  });
+
   /* 4b. Przełącznik wersji (np. stage plot optimum / minimum) --------------
      Bez JS widać oba panele; z JS widać tylko wybrany. */
   document.querySelectorAll('[data-version-switch]').forEach(function (group) {

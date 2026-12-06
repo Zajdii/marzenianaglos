@@ -79,7 +79,10 @@
 
         <!--
           SKŁAD: każda osoba to jeden blok <article class="member">.
-          Zdjęcia: ./assets/sklad/imie-nazwisko.jpg (nazwa pliku podana przy każdej osobie; proporcje 4:5, np. 1200 x 1500 px).
+          Zdjęcia (po dwa na osobę, pionowe, np. 1200 x 1500 px):
+            ./assets/sklad/imie-nazwisko.jpg            = zdjęcie prywatne (widać je domyślnie)
+            ./assets/sklad/imie-nazwisko-instrument.jpg = zdjęcie z instrumentem (pojawia się po najechaniu, karta się obraca)
+          Gdy jest tylko zdjęcie prywatne, karta się nie obraca. Gotowy przykład: Marcin Hajduk.
           Opisy w <span class="fill">[...]</span> to miejsca do uzupełnienia.
         -->
         <div class="stack--lg">
@@ -89,8 +92,15 @@
             <h3 class="member-group__title">Wokal</h3>
             <div class="grid grid--3">
               <article class="member">
-                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/asia-falkowska.jpg">
-                  <img src="./assets/sklad/asia-falkowska.jpg" alt="Asia Falkowska" loading="lazy" width="1200" height="1500">
+                <div class="flip">
+                  <div class="flip__inner">
+                    <div class="media media--portrait flip__face" data-placeholder="Zdjęcie prywatne: assets/sklad/asia-falkowska.jpg">
+                      <img src="./assets/sklad/asia-falkowska.jpg" alt="Asia Falkowska" loading="lazy" width="1200" height="1500">
+                    </div>
+                    <div class="media media--portrait flip__face flip__face--back" data-placeholder="Zdjęcie z instrumentem: assets/sklad/asia-falkowska-instrument.jpg">
+                      <img src="./assets/sklad/asia-falkowska-instrument.jpg" alt="Asia Falkowska przy mikrofonie" loading="lazy" width="1200" height="1500">
+                    </div>
+                  </div>
                 </div>
                 <div class="member__body">
                   <span class="tag">Wokal</span>
@@ -100,8 +110,15 @@
               </article>
 
               <article class="member">
-                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/lidia-plociennik.jpg">
-                  <img src="./assets/sklad/lidia-plociennik.jpg" alt="Lidia Płóciennik" loading="lazy" width="1200" height="1500">
+                <div class="flip">
+                  <div class="flip__inner">
+                    <div class="media media--portrait flip__face" data-placeholder="Zdjęcie prywatne: assets/sklad/lidia-plociennik.jpg">
+                      <img src="./assets/sklad/lidia-plociennik.jpg" alt="Lidia Płóciennik" loading="lazy" width="1200" height="1500">
+                    </div>
+                    <div class="media media--portrait flip__face flip__face--back" data-placeholder="Zdjęcie z instrumentem: assets/sklad/lidia-plociennik-instrument.jpg">
+                      <img src="./assets/sklad/lidia-plociennik-instrument.jpg" alt="Lidia Płóciennik przy mikrofonie" loading="lazy" width="1200" height="1500">
+                    </div>
+                  </div>
                 </div>
                 <div class="member__body">
                   <span class="tag">Wokal</span>
@@ -111,8 +128,15 @@
               </article>
 
               <article class="member">
-                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/ania-wlodarczyk.jpg">
-                  <img src="./assets/sklad/ania-wlodarczyk.jpg" alt="Ania Włodarczyk" loading="lazy" width="1200" height="1500">
+                <div class="flip">
+                  <div class="flip__inner">
+                    <div class="media media--portrait flip__face" data-placeholder="Zdjęcie prywatne: assets/sklad/ania-wlodarczyk.jpg">
+                      <img src="./assets/sklad/ania-wlodarczyk.jpg" alt="Ania Włodarczyk" loading="lazy" width="1200" height="1500">
+                    </div>
+                    <div class="media media--portrait flip__face flip__face--back" data-placeholder="Zdjęcie z instrumentem: assets/sklad/ania-wlodarczyk-instrument.jpg">
+                      <img src="./assets/sklad/ania-wlodarczyk-instrument.jpg" alt="Ania Włodarczyk przy mikrofonie" loading="lazy" width="1200" height="1500">
+                    </div>
+                  </div>
                 </div>
                 <div class="member__body">
                   <span class="tag">Wokal</span>
@@ -128,21 +152,33 @@
             <h3 class="member-group__title">Instrumenty</h3>
             <div class="grid grid--4">
               <article class="member">
-                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/mateusz-krasny.jpg">
-                  <img src="./assets/sklad/mateusz-krasny.jpg" alt="Mateusz Krasny" loading="lazy" width="1200" height="1500">
+                <div class="flip">
+                  <div class="flip__inner">
+                    <div class="media media--portrait flip__face" data-placeholder="Zdjęcie prywatne: assets/sklad/mateusz-krasny.jpg">
+                      <img src="./assets/sklad/mateusz-krasny.jpg" alt="Mateusz Krasny" loading="lazy" width="1200" height="1500">
+                    </div>
+                    <div class="media media--portrait flip__face flip__face--back" data-placeholder="Zdjęcie z instrumentem: assets/sklad/mateusz-krasny-instrument.jpg">
+                      <img src="./assets/sklad/mateusz-krasny-instrument.jpg" alt="Mateusz Krasny przy instrumencie" loading="lazy" width="1200" height="1500">
+                    </div>
+                  </div>
                 </div>
                 <div class="member__body">
                   <span class="tag">Perkusja i lider zespołu</span>
                   <h4 class="member__name">Mateusz Krasny</h4>
                   <p class="member__text"><span class="fill">[2-3 zdania o Mateuszu.]</span></p>
-                  <!-- TELEFON LIDERA: kontakt w sprawie koncertów -->
-                  <p class="member__text">Koncerty i współpraca: <a href="tel:+48694511638">+48 694 511 638</a></p>
                 </div>
               </article>
 
               <article class="member">
-                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/marcin-hajduk.jpg">
-                  <img src="./assets/sklad/marcin-hajduk.jpg" alt="Marcin Hajduk" loading="lazy" width="1200" height="1500">
+                <div class="flip">
+                  <div class="flip__inner">
+                    <div class="media media--portrait flip__face" data-placeholder="Zdjęcie prywatne: assets/sklad/marcin-hajduk.jpg">
+                      <img src="./assets/sklad/marcin-hajduk.jpg" alt="Marcin Hajduk" loading="lazy" width="1200" height="1600">
+                    </div>
+                    <div class="media media--portrait flip__face flip__face--back" data-placeholder="Zdjęcie z instrumentem: assets/sklad/marcin-hajduk-instrument.jpg">
+                      <img src="./assets/sklad/marcin-hajduk-instrument.jpg" alt="Marcin Hajduk przy klawiszach" loading="lazy" width="1200" height="1600">
+                    </div>
+                  </div>
                 </div>
                 <div class="member__body">
                   <span class="tag">Klawisze i pianino</span>
@@ -152,8 +188,15 @@
               </article>
 
               <article class="member">
-                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/krzysiek-kudla.jpg">
-                  <img src="./assets/sklad/krzysiek-kudla.jpg" alt="Krzysiek Kudła" loading="lazy" width="1200" height="1500">
+                <div class="flip">
+                  <div class="flip__inner">
+                    <div class="media media--portrait flip__face" data-placeholder="Zdjęcie prywatne: assets/sklad/krzysiek-kudla.jpg">
+                      <img src="./assets/sklad/krzysiek-kudla.jpg" alt="Krzysiek Kudła" loading="lazy" width="1200" height="1500">
+                    </div>
+                    <div class="media media--portrait flip__face flip__face--back" data-placeholder="Zdjęcie z instrumentem: assets/sklad/krzysiek-kudla-instrument.jpg">
+                      <img src="./assets/sklad/krzysiek-kudla-instrument.jpg" alt="Krzysiek Kudła przy instrumencie" loading="lazy" width="1200" height="1500">
+                    </div>
+                  </div>
                 </div>
                 <div class="member__body">
                   <span class="tag">Gitara akustyczna i elektryczna</span>
@@ -163,8 +206,15 @@
               </article>
 
               <article class="member">
-                <div class="media media--portrait" data-placeholder="Zdjęcie: assets/sklad/michal-bartos.jpg">
-                  <img src="./assets/sklad/michal-bartos.jpg" alt="Michał Bartos" loading="lazy" width="1200" height="1500">
+                <div class="flip">
+                  <div class="flip__inner">
+                    <div class="media media--portrait flip__face" data-placeholder="Zdjęcie prywatne: assets/sklad/michal-bartos.jpg">
+                      <img src="./assets/sklad/michal-bartos.jpg" alt="Michał Bartos" loading="lazy" width="1200" height="1500">
+                    </div>
+                    <div class="media media--portrait flip__face flip__face--back" data-placeholder="Zdjęcie z instrumentem: assets/sklad/michal-bartos-instrument.jpg">
+                      <img src="./assets/sklad/michal-bartos-instrument.jpg" alt="Michał Bartos przy instrumencie" loading="lazy" width="1200" height="1500">
+                    </div>
+                  </div>
                 </div>
                 <div class="member__body">
                   <span class="tag">Gitara basowa</span>
@@ -195,7 +245,7 @@
           <div class="btn-row">
             <a class="btn btn--secondary" href="./wspolpraca.html">Zasady współpracy</a>
             <!-- TELEFON (Mateusz Krasny, lider) -->
-            <a class="btn btn--primary" href="tel:+48694511638">Zadzwoń: +48 694 511 638</a>
+            <a class="btn btn--primary" href="tel:+48694511638"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#phone"></use></svg>Zadzwoń: +48 694 511 638</a>
           </div>
         </div>
       </div>
